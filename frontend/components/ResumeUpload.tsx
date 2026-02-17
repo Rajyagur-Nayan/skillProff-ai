@@ -53,7 +53,7 @@ export default function ResumeUpload({
       const formData = new FormData();
       formData.append("resume", file);
 
-      const response = await fetch("http://localhost:3001/score", {
+      const response = await fetch("https://skillproff-ai.onrender.com/score", {
         method: "POST",
         body: formData,
       });
